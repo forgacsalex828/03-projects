@@ -1,0 +1,54 @@
+{
+  "guitars": [
+    {
+      "id": 1,
+      "name": "Fender Stratocaster",
+      "brand": "Fender",
+      "price": 1299,
+      "color": "Sunburst",
+      "category": "Electric",
+      "description": "A classic, versatile electric guitar known for its smooth tone and iconic feel.",
+      "image": "https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": 2,
+      "name": "Gibson Les Paul",
+      "brand": "Gibson",
+      "price": 1499,
+      "color": "Honeyburst",
+      "category": "Electric",
+      "description": "Warm humbucking sound, comfortable weight, and a legendary rock history.",
+      "image": "https://images.unsplash.com/photo-1525201548942-d8732f6617a0?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": 3,
+      "name": "Yamaha Pacifica",
+      "brand": "Yamaha",
+      "price": 799,
+      "color": "Black",
+      "category": "Electric",
+      "description": "A reliable workhorse that balances tone, quality, and value for gigging musicians.",
+      "image": "https://images.unsplash.com/photo-1556449895-a33c9dba33dd?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": 4,
+      "name": "Martin D-28",
+      "brand": "Martin",
+      "price": 1899,
+      "color": "Natural",
+      "category": "Acoustic",
+      "description": "A premium acoustic with rich resonance, crisp articulation, and timeless craftsmanship.",
+      "image": "https://images.unsplash.com/photo-1507838153414-b4b713384a76?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": 5,
+      "name": "Taylor 214ce",
+      "brand": "Taylor",
+      "price": 1699,
+      "color": "Natural",
+      "category": "Acoustic",
+      "description": "Balanced acoustic projection with a smooth fretboard and bright, polished tone.",
+      "image": "https://images.unsplash.com/photo-1525201548942-d8732f6617a0?auto=format&fit=crop&w=900&q=80"
+    }
+  ]
+}
